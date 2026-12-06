@@ -1,12 +1,12 @@
 ## Introduction
 
-I am currently the Head of CTO Office and vice CTO at the Swedish Transport Administration (STA), focusing on technology and enterprise leadership for architecure, software engineering, IT infrastructure, and telecom.
+I am currently the Head of CTO Office and vice CTO at the Swedish Transport Administration (STA), focusing on technology and enterprise leadership for architecture, software engineering, IT infrastructure, and telecom.
 
-I hold a PhD degree in cryptography from [Wrocław University of Science and Technology](https://pwr.edu.pl/en/), with a research focus in secure multi-party signature schemes for connected and distributed infrastructures such as VANET and smart railway eco-systems; conducted under supervison from associate professor [Łukasz Krzywiecki](https://cs.pwr.edu.pl/krzywiecki/). Except my full-time work at STA, I am also working towards a PhD in [data analytics](https://www.du.se/en/research/doctoral-studies/data-analytics/) at [Dalarna University](https://www.du.se/en), under the supervision of professor [Yves Rybarczyk](https://www.du.se/en/profile-page/?userId=1998846526). My research topic is data-driven decision management in software engineering and (agile) software development, with a particular focus on inter- and transdisciplinary methods for managerial decision-making, combining organizational- and management theory with statistical analysis and data science.  
+I hold a PhD degree in cryptography from [Wrocław University of Science and Technology](https://pwr.edu.pl/en/), with a research focus in secure multi-party signature schemes for connected and distributed infrastructures such as VANET and smart railway eco-systems; conducted under supervision from associate professor [Łukasz Krzywiecki](https://cs.pwr.edu.pl/krzywiecki/). Alongside my full-time work at STA, I am also working towards a PhD in [data analytics](https://www.du.se/en/research/doctoral-studies/data-analytics/) at [Dalarna University](https://www.du.se/en), under the supervision of professor [Yves Rybarczyk](https://www.du.se/en/profile-page/?userId=1998846526). My research topic is data-driven decision management in software engineering and (agile) software development, with a particular focus on inter- and transdisciplinary methods for managerial decision-making, combining organizational- and management theory with statistical analysis and data science.  
 
-I have more than **7 years** of experience as a security software engineer and system developer with focus on IT-security and secure software development, and **7 years** of experience as a manager including middle- and top management levels. I have primarily worked within finance and banking, and more recently the transport infrastructure domain. For a more detailed summary of my professional activities, [go here](roles.md). **Since 2021 I am holding a senior IEEE membership**.
+I have more than **7 years** of experience as a security software engineer and system developer with focus on IT-security and secure software development, and **7 years** of experience as a manager including middle- and top management levels. I have primarily worked within finance and banking, and more recently the transport infrastructure domain. For a more detailed summary of my professional activities, [go here](roles.md). **I have been an IEEE Senior Member since 2021.**.
 
-In my spare time, excluding research, I spend a lot of time with my family, running, weightlifting, hiking, cross-country skiing, training karate and muay thai, reading fiction, philosophy and mathematics, and occasionally play and construct board games. My [Erdős number](https://mathscinet.ams.org/mathscinet/freetools/collab-dist) is 4. My Google Scholar H-index is: **5** (2026-10-27).
+In my spare time, excluding research, I spend a lot of time with my family, running, weightlifting, hiking, cross-country skiing, training karate and muay thai, reading fiction, philosophy and mathematics, and occasionally play and construct board games. My [Erdős number](https://mathscinet.ams.org/mathscinet/freetools/collab-dist) is **4**. My Google Scholar H-index is: **5** (2026-10-27).
 
 <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="35">[GitHub](https://github.com/hannessalin)&nbsp;&nbsp;
 <img src="Google_Scholar_logo.svg" width="35">[Google Scholar](https://scholar.google.com/citations?user=yh4HgFMAAAAJ&hl=sv&oi=ao)&nbsp;&nbsp;
@@ -65,7 +65,7 @@ In my spare time, excluding research, I spend a lot of time with my family, runn
 1. Salin, H., Rybarczyk, Y., Han, M., & Nyberg, R. G. [*Quality Metrics for Software Development Management and Decision Making: An Analysis of Attitudes and Decisions*](https://link.springer.com/chapter/10.1007/978-3-031-21388-5_37). In International Conference on Product-Focused Software Process Improvement (pp. 525-530). Springer, Cham., 2022
 
 ## Academic Responsibilities
-Peer-revewing, program chair, and journal reviewer responsibilites.
+Peer-revewing, program chair, and journal reviewer responsibilities.
 - Reviewer for [*Journal of Information Security and Applications*](https://www.sciencedirect.com/journal/journal-of-information-security-and-applications)
 - Program chair for [*SAC 2027: Lean and Agile Software Development track*](https://lasd.pl)
 - Program chair for [*XP 2026: Poster track*](https://conf.researchr.org/track/xp-2026/xp-2026-poster)
@@ -117,10 +117,10 @@ Supervision and mentoring of master and bachelor thesis student projects with to
 
 ## Selected Invited Lectures and Public Talks
 - [Lecture on the use of AI assisted Software Development, AI on the Schedule conference, Dalarna University, 2026](https://www.du.se/sv/om-oss/konferenser/ai-pa-schemat--perspektiv-metoder-och-arbetssatt-for-utbildning-forskning-och-pedagogisk-utveckling/)
-- [Lecure on Esoteric Cryptography, Invited lecture, Skövde University, 2024](https://www.his.se/en/education/informatics/privacy-information-and-cyber-security-masters-programme-iicma/)
-- [Lecure on Data-Driven Decision-Making and Agility, The Swedish Academy of Board Directors, 2023](https://www.styrelseakademien.se/aktiviteter)
-- [Lecure on Randomness in Cryptography, Invited lecture, Skövde University, 2023](https://www.his.se/en/education/informatics/privacy-information-and-cyber-security-masters-programme-iicma/)
-- [Lecure on Agile and Experiment-oriented Ways of Working, DFS 2020](https://dfs.se/pa_gang/agiladalarna-agila-experiment-pa-nordea/)
+- [Lecture on Esoteric Cryptography, Invited lecture, Skövde University, 2024](https://www.his.se/en/education/informatics/privacy-information-and-cyber-security-masters-programme-iicma/)
+- [Lecture on Data-Driven Decision-Making and Agility, The Swedish Academy of Board Directors, 2023](https://www.styrelseakademien.se/aktiviteter)
+- [Lecture on Randomness in Cryptography, Invited lecture, Skövde University, 2023](https://www.his.se/en/education/informatics/privacy-information-and-cyber-security-masters-programme-iicma/)
+- [Lecture on Agile and Experiment-oriented Ways of Working, DFS 2020](https://dfs.se/pa_gang/agiladalarna-agila-experiment-pa-nordea/)
 - [Lecture on Transport Layer Security and Public Key Infrastructures, DFS 2019](https://dfs.se/pa_gang/kryptera-trafik-i-natverket/)
 - [Lecture on Secure Coding, Nordea Developer Days, 2019](www.nordea.se)
 - [Lecture on Public Key Infrastructure and Software Development, LulSec 2018](https://dfs.se/pa_gang/pki-dagen/)
@@ -143,9 +143,9 @@ Supervision and mentoring of master and bachelor thesis student projects with to
     - [*Thesis*](http://www.diva-portal.org/smash/record.jsf?dswid=-7649&pid=diva2%3A654430&c=3&searchType=SIMPLE&language=sv&query=hannes+salin&af=%5B%5D&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=50&sortOrder=author_sort_asc&sortOrder2=title_sort_asc&onlyFullText=false&sf=all) 
 - KTH Royal Institute of Technology, Bachelor of Science (B.Sc.) in Computer Science & Engineering, 2011
     - [*Thesis*](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A654303&dswid=-9007)
-- Army ranger squad leader in the [Swedish Army Ranger Batalion](https://www.forsvarsmakten.se/sv/organisation/norrlands-dragonregemente-k-4/?TSPD_101_R0=08054bd396ab20005ebc657309951d0f50fc33e0f93393dcfedd8f94f9747cb8862ab6422333eadc08a148d1b914300052b41cb2294bea8a7859c8b33df9544f85dbac772ffce7b3bde13bb377f522561bc6a680715ef23588ef2f5541303bb2), responsible for a ranger squad primarily focused on reconnaissance, demolition, and combat operations behind enemy lines in subarctic or otherwise difficult environments. 2005-2006
+- Army ranger squad leader in the [Swedish Army Ranger Battalion](https://www.forsvarsmakten.se/sv/organisation/norrlands-dragonregemente-k-4/?TSPD_101_R0=08054bd396ab20005ebc657309951d0f50fc33e0f93393dcfedd8f94f9747cb8862ab6422333eadc08a148d1b914300052b41cb2294bea8a7859c8b33df9544f85dbac772ffce7b3bde13bb377f522561bc6a680715ef23588ef2f5541303bb2), responsible for a ranger squad primarily focused on reconnaissance, demolition, and combat operations behind enemy lines in subarctic or otherwise difficult environments. 2005-2006
  
-## Languages
+## Language Proficiency
 
 - Swedish (native)
 - English (professional)
