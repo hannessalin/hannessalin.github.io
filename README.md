@@ -14,7 +14,18 @@ In my spare time, excluding research, I spend a lot of time with my family, runn
 <img src="ORCID_iD.svg" width="30">[ORCID](https://orcid.org/0000-0001-6327-3565)&nbsp;&nbsp;
 <img src="https://i.stack.imgur.com/3zEkd.png" width="30">[Researchgate](https://www.researchgate.net/profile/Hannes-Salin)
 
+## Research Interests
+### Cryptography and Cybersecurity
+- Applied cryptography and cryptographic protocol design.
+- Cryptanalysis and provable security.
+- Multi-party cryptographic schemes.
+- Security and privacy in intelligent connected infrastructures.
 
+### Software Engineering
+- Empirical software engineering.
+- Data-driven managerial decision-making.
+- Agile software engineering and organizational agility.
+- Developer experience and software engineering productivity.
 
 ## Publications
 ### Cryptography
@@ -65,7 +76,7 @@ Peer-revewing, program chair, and journal reviewer responsibilites.
 - Program chair for [*XP 2024: Poster track*](https://www.agilealliance.org/xp2024/posters/)
 - Session chair for [*IoTBDS 2023: Internet of Things track*](https://www.insticc.org/node/TechnicalProgram/IoTBDS/2023/session/P21944)
 
-## PhD Student Supervision
+## Doctoral Supervision
 - Co-supervisor to PhD candidate [*Krzysztof Tałałaj*](https://cs.pwr.edu.pl/talalaj/), Wrocław University of Science and Technology (2026 - ongoing)
 - Co-supervisor to PhD candidate [*Karol Niczyj*](https://www.researchgate.net/scientific-contributions/Karol-Niczyj-2265608120), Wrocław University of Science and Technology (2026 - ongoing)
 
@@ -73,15 +84,7 @@ Peer-revewing, program chair, and journal reviewer responsibilites.
 Accepted research grant applications.
 -  [*Social-psychological aspects of secure agile software engineering (Psycurity)*](https://foiportalen.trafikverket.se/seprojekt/586), TRV 2025/26918, Trafikverket Forskning och Innovation (FOI), **2 million SEK**, co-applicant: [*Lucas Gren*](https://scholar.google.se/citations?user=i4OdPVQAAAAJ&hl=sv), Göteborg University.
 
-## Thesis Work
-- Salin, H. [*Secure Multi-Party Schemes for Intelligent Connected Infrastructures*](https://bip.pwr.edu.pl/fcp/mGBUKOQtTKlQhbx08SlkTVxZeUTgtCgg9ACFDC0RPTnVBG1gnBVcoFW8SBDRKHg/4/public/bip/doktoraty/salin_h/hannes_salin_rozprawa_phd.pdf), PhD thesis, 2025
-- Salin, H., Gkougkaras, V. [*The Effects of Cybersecurity Training for Software Development Organizations*](www.bth.se), (2nd) Master thesis, 2025
-- Salin,H. [*On Russell’s Paradox and Attempted Resolutions*](http://www.diva-portal.org/smash/record.jsf?dswid=-5163&pid=diva2%3A1767620&c=5&searchType=SIMPLE&language=sv&query=hannes+salin&af=%5B%5D&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=50&sortOrder=author_sort_asc&sortOrder2=title_sort_asc&onlyFullText=false&sf=all), (3rd) Bachelor thesis, 2023
-- Salin,H. [*Pairing-Based Cryptography in Theory and Practice*](https://www.diva-portal.org/smash/record.jsf?dswid=-7261&pid=diva2%3A1566787&c=2&searchType=UNDERGRADUATE&language=sv&query=&af=%5B%5D&aq=%5B%5B%7B%22freeText%22%3A%22cryptography%22%7D%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=50&sortOrder=dateIssued_sort_desc&sortOrder2=title_sort_asc&onlyFullText=false&sf=all), (2nd) Bachelor thesis, 2021
-- Salin,H. [*Gap Analysis in Cooperative Systems within Intelligent Transportation Systems*](http://www.diva-portal.org/smash/record.jsf?dswid=-7649&pid=diva2%3A654430&c=3&searchType=SIMPLE&language=sv&query=hannes+salin&af=%5B%5D&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=50&sortOrder=author_sort_asc&sortOrder2=title_sort_asc&onlyFullText=false&sf=all), (1st) Master thesis, 2012
-- Salin,H. [*Analysis of Pseudorandom Number Generators: LFSR, LCG and AES-based Algorithms*](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A654303&dswid=-9007), (1st) Bachelor thesis, 2011
-
-## Thesis Supervising
+## Master's and Bachelor's Thesis Supervision
 
 Supervision and mentoring of master and bachelor thesis student projects with topics primarily on cryptography and IT-security. My contribution included the specification of problem statements, ideas for research, supervising students in research methodology, scientific writing and cryptography. The main responsibilities except supervising activities, was to announce and execute projects, interview candidates and jointly with academia approve resulting master thesis reports.
 
