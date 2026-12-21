@@ -152,10 +152,10 @@ Supervision and mentoring of master and bachelor thesis student projects with to
 - French (beginner)
 - Finnish (beginner)
 
-## Athletic Achievements and Other Accomplishments
+## Other
 
 - A-level instructor license in Karate, [Karate Sweden](https://www.karatesweden.se)
-- 6th place (of 64 teams), [Para Endurance Race 2019](https://paraendurance.org), 70 km rucking and land navigation
+- Chairman, board member for Agile Glesbygd, 2023 - present. 
 
 ## References
 Will be shared upon request.
